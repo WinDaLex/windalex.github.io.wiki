@@ -9,6 +9,7 @@ so, let me
 * [[ 优秀博客 ]]
 * [[ 优秀网站 ]]
 * [[ 番茄工作法 ]]
+* [[ Shell ]]
 * [[ Maven ]]
 * [[ Spring ]]
 * [[ Tornado ]]
