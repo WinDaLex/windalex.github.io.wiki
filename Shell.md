@@ -2,4 +2,7 @@
 * 图形用户界面（Graphical User Interface, GUI）
 * 命令行界面（Command Line Interface, CLI）
 
-我们通常所说的 Shell 都是指类 Unix 系统中的 CLI。
+## 类 Unix 系统上常见的 Shell
+我们通常所说的 Shell 都是指类 Unix 系统中的 CLI。在类 Unix 系统，尤其是 Linux 上，最常用的 Shell 有：
+* Bourne shell（sh）
+* Bourne-Again shell（bash）
