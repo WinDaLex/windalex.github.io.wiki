@@ -11,7 +11,7 @@
 如果要输出空白字符或某些特殊字符，就需要用双引号或单引号。
 
     echo "hello  world "
-    echo "hello  world "
+    echo 'hello  world '
 
 会输出 `hello  world \n`。被引号包含的部分其实是被 Shell 当成了一个参数，传递给 echo 命令。
 
