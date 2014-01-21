@@ -13,6 +13,9 @@
     echo "hello  world "
     echo 'hello  world '
 
-会输出 `hello  world \n`。被引号包含的部分其实是被 Shell 当成了一个参数，传递给 echo 命令。
+会输出 `hello  world \n`。被引号包含的部分其实是被 Shell 当成了一个参数，传递给 echo 命令。而双引号和单引号的区别就是，双引号中可以使用变量，而单引号中不行。如下：
 
-# 未完成条目
+    > echo "$SHELL"
+    /bin/bash
+    > echo '$SHELL'
+    $SHELL
