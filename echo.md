@@ -41,4 +41,5 @@
 Shell 还有另一个常用于输出的命令，请见 [[printf]]。
 
 ## References
-[Wikipedia：echo (command)](http://en.wikipedia.org/wiki/Echo_(command\))
+[Wikipedia:echo (command)](http://en.wikipedia.org/wiki/Echo_(command\))  
+[《Linux Shell 脚本攻略》](http://book.douban.com/subject/6889456/)
