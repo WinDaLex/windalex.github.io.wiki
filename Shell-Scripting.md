@@ -14,4 +14,5 @@
 * 杂项工具：bc、dc、cal、date、lp、lpr
 
 ## References
-[Wikipedia:Shell script](http://en.wikipedia.org/wiki/Shell_scripting)
+[Wikipedia: Shell script](http://en.wikipedia.org/wiki/Shell_scripting)  
+[Wikipedia: List of Unix utilities](http://en.wikipedia.org/wiki/List_of_Unix_utilities)
