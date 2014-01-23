@@ -2,7 +2,7 @@
 
 ## 常用程序与命令
 类 Unix 系统上编写 Shell Scripting 常用的程序与命令如下：
-* **文件操作：**cat、cd、cksum、cmp、cp、dd、du、df、file、fsck、fuser、ln、ls、mkdir、mount、mv、pax、pwd、rm、rmdir、size、split、tee、touch、type、umask
+* **文件操作：**[[cat]]、cd、cksum、cmp、cp、dd、du、df、file、fsck、fuser、ln、ls、mkdir、mount、mv、pax、pwd、rm、rmdir、size、split、tee、touch、type、umask
 * **进程管理：**at、bg、chroot、cron、fg、kill、killall、nice、pgrep、pidof、pkill、ps、pstree、time、top
 * **用户环境：**clear、env、exit、finger、history、id、logname、mesg、passwd、su、sudo、uptime、talk、tput、uname、w、wall、who、whoami、write
 * **权限管理：**chmod、chown、chgrp
