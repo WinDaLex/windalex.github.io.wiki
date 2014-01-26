@@ -11,7 +11,7 @@
 * **网络工具：** dig、host、ifconfig、inetd、netcat、netstat、nslookup、ping、rdate、rlogin、route、ssh、traceroute
 * **查找工具：** [[find]]、[[grep]]、[[locate]]、whatis、whereis
 * **查阅文档：** apropos、help、man
-* **杂项工具：** [[bc]]、dc、cal、date、lp、lpr、script、scriptreplay
+* **杂项工具：** [[bc]]、dc、cal、date、lp、lpr、[[script]]、[[scriptreplay]]
 
 ## References
 [Wikipedia: Shell script](http://en.wikipedia.org/wiki/Shell_scripting)  
