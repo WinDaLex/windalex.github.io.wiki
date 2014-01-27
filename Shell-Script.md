@@ -1,7 +1,7 @@
-**Shell Scripting** 是一种可以被 [[Shell]] 运行的脚本，通常是解释型语言，常用作文件操作、进程操作、用户管理、权限管理、文本编辑等。
+**Shell Script** 是一种可以被 [[Shell]] 运行的脚本，通常是解释型语言，常用作文件操作、进程操作、用户管理、权限管理、文本编辑等。
 
 ## 常用程序与命令
-类 Unix 系统上编写 Shell Scripting 常用的程序与命令如下：
+类 Unix 系统上编写 Shell Script 常用的程序与命令如下：
 * **文件操作：** [[cat]]、[[tac]]、[[rev]]、cd、cksum、cmp、cp、dd、du、df、file、fsck、fuser、ln、ls、mkdir、mount、mv、pax、pwd、rm、rmdir、size、split、tee、touch、type
 * **进程管理：** at、bg、chroot、cron、fg、kill、killall、nice、pgrep、pidof、pkill、ps、pstree、time、top
 * **用户环境：** [[clear]]、[[env]]、exit、finger、history、id、logname、mesg、passwd、su、sudo、uptime、talk、tput、uname、w、wall、who、whoami、write
