@@ -1,4 +1,4 @@
-**cat** 是一个 [[Shell Scripting]] 中的常用命令，常用于查看文本、将文本的内容输出。但实际上，cat 的本意是 concatenate （拼接），用来将多个文件的内容拼接在一起。
+**cat** 是一个 Unix-like 系统上的常用工具，用来查看文本、将文本的内容输出。而 cat 是 concatenate （拼接）的缩写，因为其最初的用途便是将多个文件的内容拼接在一起。
 
 ## 用法
 查看文本、将文本的内容输出：
@@ -24,4 +24,4 @@ cat 还可以用来将标准输入转换到标准输出，这种用法通常会�
 
 ## See also
 [[tac]]  
-[[Shell Scripting]]
+[[Unix-like 系统上的常用工具及 Shell builtin 命令]]
