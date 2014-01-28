@@ -4,24 +4,24 @@
 ### 录制与回放终端会话
 录制终端会话：
 
-    % script -t 2> timingfile
+    $ script -t 2> timingfile
     Script started, file is typescript
-    % ls
+    $ ls
     <etc, etc>
-    % exit
+    $ exit
     Script done, file is typescript
 
 进行回放：
-    % scriptreplay timingfile
+    $ scriptreplay timingfile
 
 ### 实时广播
 使用 -f 参数可以进行实时广播：
 
-    % mkfifo foo; script -f foo
+    $ mkfifo foo; script -f foo
 
 接收广播：
 
-    % cat foo
+    $ cat foo
 
 ## See also
 [[scriptreplay]]
