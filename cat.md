@@ -3,19 +3,19 @@
 ## 用法
 查看文本、将文本的内容输出：
 
-    >> cat file.txt
+    $ cat file.txt
     This is a line inside file.txt
 
 拼接文本：
 
-    >> cat file1.txt file2.txt file3.txt
+    $ cat file1.txt file2.txt file3.txt
     This is a line inside file1.txt
     This is a line inside file2.txt
     This is a line inside file3.txt
 
 cat 还可以用来将标准输入转换到标准输出，这种用法通常会带参数使用：
 
-    >> echo 'text' | cat
+    $ echo 'text' | cat
     text
 
 ## 常用参数
