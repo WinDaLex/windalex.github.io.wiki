@@ -8,6 +8,8 @@ Online Judges have ranklists showing users with the biggest number of accepted s
 
 * [UVa Online Judge](http://uva.onlinejudge.org/)
 
+Here you will find hundreds of problems. They are like the ones used during programming contests, and are available in HTML and PDF formats. You can submit your sources in a variety of languages, trying to solve any of the problems available in our database.
+
 * [Codeforces](http://codeforces.com/): is a project joining people interested in and taking part in programming contests.
 
 On one hand, Codeforces is a social network dedicated to programming and programming contests. On the other hand, it is a platform where contests are held regularly, the participant's skills are reflected by their rating and the former contests can be used to prepare.
@@ -16,6 +18,6 @@ On one hand, Codeforces is a social network dedicated to programming and program
 
 Through LeetCode, you can:
 
-1. Code -> Code solution using the Online Judge system.
-1. Read -> Read high quality article featuring in-depth thought process. Also read other LeetCoders’ code.
-1. Discuss -> Discuss your thoughts about the problem with other LeetCoders.
+1. Code => Code solution using the Online Judge system.
+1. Read => Read high quality article featuring in-depth thought process. Also read other LeetCoders’ code.
+1. Discuss => Discuss your thoughts about the problem with other LeetCoders.
