@@ -2,14 +2,6 @@
 
 GoAgent 可以在多种操作系统上运行，例如 Microsoft Windows、OS X、iOS（需越狱）、Linux、Android、OpenWRT 等。
 
-## 图文教程
+## 官方网站
 
-https://code.google.com/p/goagent/wiki/InstallGuide
-
-## 常见问题
-
-https://code.google.com/p/goagent/wiki/FAQ
-
-## 配置介绍
-
-https://code.google.com/p/goagent/wiki/ConfigIntroduce
+https://code.google.com/p/goagent
