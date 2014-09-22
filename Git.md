@@ -1,6 +1,6 @@
-**Git** 是一种版本控制工具
+**Git** 是一种版本控制工具，不同与其他主流的集中式版本控制系统，如 CVS，SVN 等，Git 是分布式的，因此几乎所有操作都可以在本地离线完成。
 
-### Pros & cons
+## Pros & cons
 
 \+ 分布式  
 \+ 本地  
@@ -8,9 +8,9 @@
 
 \- 复杂的学习曲线
 
-### Tips
+## Tips
 
-* 命令自动补全
+### 命令自动补全
 
 Git 默认无法像其他命令行工具一样，用 tab 键自动补全或给出建议，但其实 Git 有提供自动完成脚本，需要自己手动将脚本加载到 Shell 中。步骤如下：
 
@@ -19,7 +19,7 @@ Git 默认无法像其他命令行工具一样，用 tab 键自动补全或给�
 3. 将该文件放在 HOME 目录下，最好在前面加个点变成隐藏文件，即 `cp git-completion.bash ~/.git-completion.bash`
 4. 让 Shell 自动加载该脚本，即在 .bashrc 或 .bash_profile 中添加一行 `source ~/.git-completion.bash`
 
-### Reference
+## Reference
 
 * [git - the simple guide](http://rogerdudler.github.io/git-guide/)：短小精悍的 Git 入门教程，介绍最基本的 Git 命令和原理，快速上手 Git。
 * [Git Reference](http://gitref.org/)：针对 Git 的命令逐一进行讲解，有详细的说明和示例。
