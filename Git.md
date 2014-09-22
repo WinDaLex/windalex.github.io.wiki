@@ -8,7 +8,19 @@
 
 \- 复杂的学习曲线
 
+### Tips
+
+* 命令自动补全
+
+Git 默认无法像其他命令行工具一样，用 tab 键自动补全或给出建议，但其实 Git 有提供自动完成脚本，需要自己手动将脚本加载到 Shell 中。步骤如下：
+
+1. 下载 Git 的源码
+2. 在 contrib/completion 目录中，可以看到几个后缀不同的文件。根据 Shell 的类型，下载对应后缀的文件。例如：使用的是 Bash，则下载 git-completion.bash 文件。
+3. 将该文件放在 HOME 目录下，最好在前面加个点变成隐藏文件，即 `cp git-completion.bash ~/.git-completion.bash`
+4. 让 Shell 自动加载该脚本，即在 .bashrc 或 .bash_profile 中添加一行 `source ~/.git-completion.bash`
+
 ### Reference
+
 * [git - the simple guide](http://rogerdudler.github.io/git-guide/)：短小精悍的 Git 入门教程，介绍最基本的 Git 命令和原理，快速上手 Git。
 * [Git Reference](http://gitref.org/)：针对 Git 的命令逐一进行讲解，有详细的说明和示例。
 * [Pro Git](http://git-scm.com/book)：相对于 Git Reference 更为详细，Git 进阶书籍。
