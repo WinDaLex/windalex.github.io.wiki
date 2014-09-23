@@ -27,6 +27,18 @@ Torvalds 开发的，最初就是为了管理 Linux 内核开发而设计的。
 
 \- 复杂的学习曲线
 
+## Usage
+
+在 Git 中，文件有四种状态，分别是：untracked，unmodified，modified，staged。
+
+要想对项目进行版本控制，首先，需要对项目文件进行跟踪。跟踪文件发生变化之后，可以将文件暂存。这时候，文件会进入暂存区。可以多次执行命令将修改过的文件放入暂存区后，执行一次提交更新的命令，所有变化便会被提交到版本库中。
+
+这过程中，涉及到 Git 最常用的两个命令有 git add、git commit。除此之外，git init、git clone、git rm、git mv 等命令也是在这过程中可能用到的。
+
+当涉及 Git 的分支功能时，还有 git branch、git checkout 等常用命令。
+
+而当涉及 Git 的远程仓库时，还需要用到 git push、git pull、git fetch 等命令。
+
 ## Tips
 
 ### 命令自动补全
