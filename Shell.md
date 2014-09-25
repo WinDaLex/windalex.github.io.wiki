@@ -8,4 +8,5 @@
 * Bourne-Again shell（bash）
 
 ## See also
-[[Shell Scripting]]
+[[ Shell Scripting ]]
+[[ Unix like 系统上的常用工具及 Shell 内建命令 ]]
