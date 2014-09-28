@@ -28,15 +28,40 @@ Git 每次提交变化都需要两步：先将变化添加到暂存区，再将�
 
 ## Usage
 
+要想使用 Git，你必须使用命令 git init 初始化一个新的仓库，或者使用命令 git clone 一个现有的仓库。普通目录和 Git 仓库的区别在于，Git 仓库中，除了项目文件之外，还有一个名为 .git 的隐藏目录，该目录存放了所有版本信息及 git 中的对象、指针等文件。
+
 在 Git 中，文件有四种状态，分别是：untracked，unmodified，modified，staged。
 
 要想对项目进行版本控制，首先，需要对项目文件进行跟踪。跟踪文件发生变化之后，可以将文件暂存。这时候，文件会进入暂存区。可以多次执行命令将修改过的文件放入暂存区后，执行一次提交更新的命令，所有变化便会被提交到版本库中。
 
-这过程中，涉及到 Git 最常用的两个命令有 git add、git commit。除此之外，git init、git clone、git rm、git mv 等命令也是在这过程中可能用到的。
+这过程中，涉及到 Git 最常用的两个命令有 git add、git commit。除此之外，git rm、git mv 等命令也是在这过程中可能用到的。
 
 当涉及 Git 的分支功能时，还有 git branch、git checkout 等常用命令。
 
 而当涉及 Git 的远程仓库时，还需要用到 git push、git pull、git fetch 等命令。
+
+所有 Git 常用的命令如下（输入 `git help` 命令可以查看）：
+* add：将文件内容添加到暂存区中。
+* bisect
+* branch：列出、创建或删除分支
+* checkout：切换到一个分支或工作路径
+* clone：复制一个仓库到一个新的目录中
+* commit：将变化提交到仓库中
+* diff：
+* fetch
+* grep
+* init
+* log
+* merge
+* mv
+* pull
+* push
+* rebase
+* reset
+* rm
+* show
+* status
+* tag
 
 ## Tips
 
